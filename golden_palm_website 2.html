@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#11100d">
+<title>Golden Palm Malaysia | Premium Dates, Nuts & Dried Fruits</title>
+<meta name="description" content="Shop dates, nuts and dried fruits from Golden Palm Malaysia. Browse our collection and order by WhatsApp.">
+<style>
+:root{--bg:#11100d;--panel:#1c1a15;--gold:#d8b66e;--cream:#f7f0e2;--muted:#c8bfad;--line:#ffffff1b}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--cream);font:16px/1.6 Arial,Helvetica,sans-serif}a{color:inherit;text-decoration:none}button{font:inherit;cursor:pointer}.wrap{width:min(1120px,92%);margin:auto}
+header{position:sticky;top:0;z-index:10;background:#11100df2;border-bottom:1px solid var(--line);backdrop-filter:blur(12px)}.nav{height:72px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{font:24px Georgia,serif;letter-spacing:2px;color:var(--gold);line-height:1.1}.brand small{display:block;font:9px Arial;letter-spacing:3px;color:var(--cream);text-align:center;margin-top:5px}.navlinks{display:flex;gap:24px;color:var(--muted);font-size:14px}.navlinks a:hover{color:var(--gold)}.cartbtn,.btn{border:0;border-radius:3px;background:var(--gold);color:#17130b;padding:11px 17px;font-weight:bold}.cartbtn span{background:#17130b;color:var(--gold);padding:2px 7px;border-radius:20px;margin-left:5px}
+.hero{padding:82px 0;background:radial-gradient(ellipse at 78% 42%,#5b4723 0%,#211b10 32%,#11100d 70%)}.heroGrid{display:grid;grid-template-columns:1.1fr .9fr;gap:35px;align-items:center}.eyebrow{color:var(--gold);font-size:11px;letter-spacing:4px;text-transform:uppercase;font-weight:bold}h1{font:clamp(42px,6vw,68px)/1.08 Georgia,serif;margin:17px 0}h1 em{color:var(--gold);font-style:normal}.hero p{max-width:570px;color:var(--muted);font-size:17px;margin-bottom:27px}.heroVisual{min-height:310px;border:1px solid #d8b66e66;border-radius:48% 48% 5px 5px;background:linear-gradient(145deg,#3b2c16,#17140f);display:grid;place-items:center;text-align:center;box-shadow:0 25px 70px #0008}.heroVisual strong{font:38px Georgia,serif;letter-spacing:3px;color:var(--gold)}.heroVisual small{display:block;font:10px Arial;letter-spacing:5px;color:var(--cream);margin-top:12px}.btn.secondary{display:inline-block;background:transparent;border:1px solid var(--gold);color:var(--gold);margin-left:8px}
+section{padding:68px 0}.sectionHead{text-align:center;margin-bottom:32px}.sectionHead h2,.about h2,.contact h2{font:36px Georgia,serif;margin:8px 0}.sectionHead p,.muted{color:var(--muted)}.filters{display:flex;justify-content:center;gap:9px;flex-wrap:wrap;margin-bottom:24px}.filter{background:transparent;border:1px solid #d8b66e66;color:var(--muted);padding:7px 14px;border-radius:30px}.filter.active{background:var(--gold);color:#17130b}.products{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.product{background:var(--panel);border:1px solid var(--line);padding:20px;border-radius:5px}.productVisual{height:145px;display:grid;place-items:center;background:linear-gradient(135deg,#302516,#17140f);font-size:57px;border-radius:3px;margin-bottom:17px}.product h3{font:23px Georgia,serif;color:var(--gold);margin:0 0 5px}.product p{color:var(--muted);font-size:14px;min-height:45px;margin:0 0 12px}.price{font-weight:bold;margin-bottom:13px}.productActions{display:flex;gap:8px}.productActions button{flex:1;padding:10px 7px;font-size:13px}.outlineBtn{background:transparent;color:var(--gold);border:1px solid var(--gold);border-radius:3px}.addBtn{background:var(--gold);color:#17130b;border:0;border-radius:3px;font-weight:bold}
+.about{background:#191710}.aboutGrid{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}.about p{color:var(--muted)}.benefits{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:22px}.benefit{border-left:2px solid var(--gold);padding:8px 12px;font-size:14px}
+.marketplaces{text-align:center}.marketGrid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:25px}.market{padding:20px;background:var(--panel);border:1px solid var(--line);border-radius:4px}.market strong{display:block;color:var(--gold);font:22px Georgia,serif}.market small{color:var(--muted)}
+.contact{text-align:center;background:linear-gradient(120deg,#302415,#17140f)}.contact p{color:var(--muted);max-width:620px;margin:0 auto 22px}
+footer{padding:25px 0;border-top:1px solid var(--line);color:var(--muted);font-size:12px}.foot{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.drawer{position:fixed;inset:0;z-index:30;display:none;background:#0009}.drawer.open{display:block}.cartPanel{position:absolute;right:0;top:0;height:100%;width:min(440px,100%);background:#17150f;padding:23px;overflow:auto;border-left:1px solid #d8b66e55}.cartHead{display:flex;justify-content:space-between;align-items:center}.cartHead h2{font:27px Georgia,serif}.close{background:transparent;border:1px solid var(--gold);color:var(--gold);padding:5px 11px}.cartLine{display:grid;grid-template-columns:1fr auto;gap:10px;padding:15px 0;border-bottom:1px solid var(--line)}.cartLine small{display:block;color:var(--muted)}.qty{display:flex;align-items:center;gap:8px}.qty button{background:transparent;border:1px solid var(--gold);color:var(--gold);width:26px;height:26px}.cartNote{font-size:13px;color:var(--muted);margin:18px 0}.checkout{width:100%;padding:13px;border:0;background:var(--gold);font-weight:bold}.empty{color:var(--muted);padding:25px 0}.notice{font-size:12px;color:var(--muted);margin-top:10px}
+@media(max-width:760px){.nav{height:auto;min-height:66px}.navlinks{gap:11px;font-size:12px}.navlinks a:nth-child(2){display:none}.brand{font-size:19px}.brand small{font-size:7px}.hero{padding:60px 0}.heroGrid,.aboutGrid{grid-template-columns:1fr}.heroVisual{min-height:190px}.products{grid-template-columns:1fr}.product p{min-height:0}.marketGrid{grid-template-columns:1fr}.sectionHead h2,.about h2,.contact h2{font-size:30px}.btn.secondary{margin:10px 0 0 0}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+<a class="brand" href="#">GOLDEN PALM<small>DATES • NUTS • DRIED FRUITS</small></a>
+<nav class="navlinks"><a href="#products">Products</a><a href="#about">Our Story</a><a href="#marketplaces">Platforms</a><a href="#contact">Contact</a></nav>
+<button class="cartbtn" onclick="openCart()">Cart <span id="cartCount">0</span></button>
+</div></header>
+<main>
+<section class="hero"><div class="wrap heroGrid">
+<div><div class="eyebrow">A taste of nature's finest</div><h1>Premium Goodness.<br><em>Beautifully Selected.</em></h1>
+<p>Discover delicious dates, quality nuts and naturally sweet dried fruits, selected for everyday enjoyment, sharing and thoughtful gifts.</p>
+<a class="btn" href="#products">Explore Products</a><a class="btn secondary" href="#contact">Contact Us</a></div>
+<div class="heroVisual"><div><strong>GOLDEN<br>PALM</strong><small>PURE • NATURAL • PREMIUM</small></div></div>
+</div></section>
+<section id="products"><div class="wrap"><div class="sectionHead"><div class="eyebrow">Our collection</div><h2>Shop Our Collection</h2><p>Choose a product and add it to your cart. Ask us for current prices and pack sizes.</p></div>
+<div class="filters"><button class="filter active" onclick="filterProducts('All',this)">All</button><button class="filter" onclick="filterProducts('Dates',this)">Dates</button><button class="filter" onclick="filterProducts('Nuts',this)">Nuts</button><button class="filter" onclick="filterProducts('Dried Fruits',this)">Dried Fruits</button></div>
+<div class="products" id="productGrid"></div>
+<p class="notice" style="text-align:center">Product selection is a starter catalogue. Confirm availability, pack size and final price with Golden Palm before payment.</p>
+</div></section>
+<section class="about" id="about"><div class="wrap aboutGrid"><div><div class="eyebrow">Welcome to Golden Palm</div><h2>Good food brings people together.</h2><p>Golden Palm is your destination for dates, nuts and dried fruits in Malaysia. We focus on carefully selected products, friendly service and a simple ordering experience.</p><div class="benefits"><div class="benefit">Carefully selected products</div><div class="benefit">Great for sharing</div><div class="benefit">Everyday treats</div><div class="benefit">Thoughtful gifting</div></div></div><div class="heroVisual"><div><strong>SHARE THE<br>GOODNESS</strong><small>A LITTLE MORE NATURAL</small></div></div></div></section>
+<section class="marketplaces" id="marketplaces"><div class="wrap"><div class="eyebrow">Find Golden Palm online</div><h2 style="font:36px Georgia,serif">Shop Across Your Favourite Platforms</h2><p class="muted">Our marketplace shops are being prepared. Add your official shop links before publishing this section.</p><div class="marketGrid"><div class="market"><strong>Shopee</strong><small>Official shop link to be added</small></div><div class="market"><strong>TikTok Shop</strong><small>Official shop link to be added</small></div><div class="market"><strong>Lazada</strong><small>Official shop link to be added</small></div></div></div></section>
+<section class="contact" id="contact"><div class="wrap"><div class="eyebrow">Let's make your order</div><h2>Ready to Find Your Favourite?</h2><p>For product availability, prices, pack sizes and delivery options across Malaysia, message Golden Palm on WhatsApp. You can also build a cart and send the full order enquiry in one message.</p><a class="btn" href="https://wa.me/601169512426?text=Hello%20Golden%20Palm%2C%20I%27d%20like%20to%20ask%20about%20your%20products." target="_blank" rel="noopener">WhatsApp Golden Palm</a></div></section>
+</main>
+<footer><div class="wrap foot"><span>© 2026 Golden Palm. All rights reserved.</span><span>Dates • Nuts • Dried Fruits | Malaysia</span><span>WhatsApp: 011-6951 2426</span></div></footer>
+<div class="drawer" id="drawer" onclick="if(event.target===this)closeCart()"><aside class="cartPanel"><div class="cartHead"><h2>Your Shopping Cart</h2><button class="close" onclick="closeCart()">Close</button></div><div id="cartItems"></div><p class="cartNote">This cart sends an order enquiry to WhatsApp. We will confirm stock, pack sizes, delivery charges and final prices with you before payment. No online card payment is collected on this website.</p><button class="checkout" onclick="checkout()">Send Order Enquiry on WhatsApp</button></aside></div>
+<script>
+const WA='601169512426';
+const products=[
+{id:1,name:'Ajwa Dates',category:'Dates',icon:'🌴',desc:'A much-loved premium date variety.'},
+{id:2,name:'Medjool Dates',category:'Dates',icon:'🌴',desc:'Large, naturally sweet and soft dates.'},
+{id:3,name:'Mariami Dates',category:'Dates',icon:'🌴',desc:'A delicious everyday date choice.'},
+{id:4,name:'Almonds',category:'Nuts',icon:'🥜',desc:'A versatile nut for snacking and recipes.'},
+{id:5,name:'Cashew Nuts',category:'Nuts',icon:'🥜',desc:'A creamy, satisfying nut favourite.'},
+{id:6,name:'Raisins',category:'Dried Fruits',icon:'🍇',desc:'Naturally sweet dried fruit for any day.'},
+{id:7,name:'Dried Figs',category:'Dried Fruits',icon:'🟣',desc:'A classic fruit with a rich flavour.'},
+{id:8,name:'Dried Apricots',category:'Dried Fruits',icon:'🍑',desc:'Bright, fruity and great for sharing.'},
+{id:9,name:'Golden Raisins',category:'Dried Fruits',icon:'🍇',desc:'A sweet addition to snacks and meals.'}
+];
+let cart={};
+function renderProducts(category='All'){const grid=document.getElementById('productGrid');grid.innerHTML=products.filter(p=>category==='All'||p.category===category).map(p=>`<article class="product"><div class="productVisual">${p.icon}</div><h3>${p.name}</h3><p>${p.desc}</p><div class="price">Price: Enquire</div><div class="productActions"><button class="addBtn" onclick="addToCart(${p.id})">Add to Cart</button><button class="outlineBtn" onclick="askProduct(${p.id})">Ask Price</button></div></article>`).join('')}
+function filterProducts(category,btn){document.querySelectorAll('.filter').forEach(x=>x.classList.remove('active'));btn.classList.add('active');renderProducts(category)}
+function addToCart(id){cart[id]=(cart[id]||0)+1;updateCart();openCart()}
+function changeQty(id,delta){cart[id]=(cart[id]||0)+delta;if(cart[id]<=0)delete cart[id];updateCart()}
+function updateCart(){let count=Object.values(cart).reduce((a,b)=>a+b,0);document.getElementById('cartCount').textContent=count;let el=document.getElementById('cartItems');let ids=Object.keys(cart);if(!ids.length){el.innerHTML='<div class="empty">Your cart is empty. Browse the collection and add a product.</div>';return}el.innerHTML=ids.map(id=>{let p=products.find(x=>x.id==id);return `<div class="cartLine"><div><strong>${p.name}</strong><small>${p.category} · Price to be confirmed</small></div><div class="qty"><button onclick="changeQty(${id},-1)">−</button>${cart[id]}<button onclick="changeQty(${id},1)">+</button></div></div>`}).join('')}
+function openCart(){document.getElementById('drawer').classList.add('open');updateCart()}
+function closeCart(){document.getElementById('drawer').classList.remove('open')}
+function askProduct(id){let p=products.find(x=>x.id===id);window.open('https://wa.me/'+WA+'?text='+encodeURIComponent('Hello Golden Palm, please share the price, pack size and availability for '+p.name+'.'),'_blank')}
+function checkout(){let ids=Object.keys(cart);if(!ids.length){alert('Your cart is empty.');return}let lines=ids.map(id=>{let p=products.find(x=>x.id==id);return '- '+p.name+' x '+cart[id]});let msg='Hello Golden Palm, I would like to enquire about this order:\n'+lines.join('\n')+'\nPlease confirm prices, pack sizes, stock and delivery charges. Thank you.';window.open('https://wa.me/'+WA+'?text='+encodeURIComponent(msg),'_blank')}
+renderProducts();updateCart();
+</script>
+</body></html>
